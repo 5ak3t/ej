@@ -112,7 +112,8 @@ Python >= 3.10 (tested on 3.11.15, CPU). The lower bounds in `pyproject.toml` ar
 pip install ejai            # the PyPI name is ejai; the import name is ej.  'ejai[eval]', 'ejai[train]' add the extras
 # from source:
 git clone https://github.com/5ak3t/ej && cd ej
-pip install -e .            # inference;  -e '.[eval]' adds the evaluator, -e '.[train]' the training extras
+python -m pip install -e .            # inference only
+# Use `python -m pip install -e '.[eval]'` for evaluation or `-e '.[train]'` for training.
 ```
 
 `ej.load('5ak3t/ej', revision='v0.0.1')` downloads the published `model.ejpack` (only that file, into the Hugging Face
