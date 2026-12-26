@@ -6,7 +6,9 @@ Issues and pull requests are welcome. Issues labelled `good first issue` are a g
 
 ```bash
 git clone https://github.com/5ak3t/ej && cd ej
-pip install -e '.[test]'
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -e '.[test]'
 ```
 
 ## Before you open a pull request

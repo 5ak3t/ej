@@ -32,7 +32,7 @@ k = labelled **records** per workflow (every question of a support record is lab
 workflows within a source, sources weighted equally). 95% CIs: a t interval over workflows when a suite has 10 or more
 workflows, else a record-cluster bootstrap (records resampled, 3 support-set salts averaged inside each draw). The count
 prior is the no-model baseline: add-one counts of the labelled answers. Aggregates:
-`benchmarks/results/adaptation/ej-0.0.1.few-shot.json`.
+[`benchmarks/results/adaptation/ej-0.0.1.few-shot.json`](../benchmarks/results/adaptation/ej-0.0.1.few-shot.json).
 
 | setting | 154 workflows, zs_wide dev (111 public-source + 43 GLM-synthetic) | 1 workflow, zs_td dev (selected on) | 3 seen workflows, td dev |
 |---|---|---|---|
